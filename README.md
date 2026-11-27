@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="https://i.pinimg.com/originals/1d/51/d7/1d51d777a9604bb303492cfcfac8e44d.gif" width="300">
+
+<img src="koi/koi.gif" width="256" alt="My GitHub koi fish" />
 
 # hi, i'm **kiki** :)
 
