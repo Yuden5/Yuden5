@@ -24,7 +24,7 @@ jobs:
       - uses: yalongwastaken/git-koi@v1
         with:
           body: white
-          size: 768x256
+          size: 768x128
           scale: 1
           output-dir: koi
 
