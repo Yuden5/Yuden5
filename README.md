@@ -23,9 +23,6 @@
   <img src="https://www.gitskins.com/api/section/stats?username=yuden5&theme=github-dark&mode=dark" alt="Mintangi's GitHub Trophies" />
 </p>
 
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=yuden5&theme=github-dark&mode=dark" alt="yuden5's Activity Graph" />
-</p>
 
 ## Languages & Tools
 
@@ -88,6 +85,3 @@
   <!---->
 </div>
 
-<p align="center">
-  <sub>Mintangi · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">Creative Dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=yuden5">GitSkins</a></sub>
-</p>
